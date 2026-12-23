@@ -2,8 +2,7 @@
 Run with:  python make_tables.py
 Output:    tables/tableN_*.{csv,md}
 
-Rebuilds Tables 1-3 from the saved results/. Each cell reports the mean
-across simulations with the standard deviations.
+Builds tables 1-3.
 """
 
 import csv

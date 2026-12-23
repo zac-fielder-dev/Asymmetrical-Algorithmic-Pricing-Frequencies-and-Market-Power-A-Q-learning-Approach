@@ -44,7 +44,7 @@ python run_main_experiments.py differentiation    # differentiation
 python impulse_response.py                        # Figures 4, 5, 6, 10
 ```
 
-The simulations run in parallel on up to 8 cores. As a guide, on an Apple M2 Pro `run_main_experiments.py` took about 3 hours 10 minutes in total: about 1.5 hours for the frequency sweep, 1 hour for costs and 45 minutes for differentiation.
+ As a guide, on an Apple M2 Pro `run_main_experiments.py` took about 3 hours 10 minutes in total: about 1.5 hours for the frequency sweep, 1 hour for costs and 45 minutes for differentiation.
 
 ## Where each result comes from
 
@@ -73,4 +73,4 @@ The simulations run in parallel on up to 8 cores. As a guide, on an Apple M2 Pro
 
 ## Reproducibility
 
-Each simulation *i* in a cell uses the RNG seed `base_seed + i`, and every simulation starts from a fresh Q-matrix. The base seeds are fixed in `run_main_experiments.py` and `impulse_response.py`, so rerunning either script reproduces the saved files in `results/` exactly, and `make_figures.py` and `make_tables.py` then reproduce the paper's figures and tables. This was checked by rerunning samples of simulations from every experiment and comparing them with the stored files. The simulator is compiled with numba's `fastmath`, so on a different CPU or with different package versions (see `requirements.txt`) a rerun may give statistically equivalent rather than bit-identical results.
+Each simulation *i* in a cell uses the RNG seed `base_seed + i`, and every simulation starts from a fresh Q-matrix. The base seeds are fixed in `run_main_experiments.py` and `impulse_response.py`. 
